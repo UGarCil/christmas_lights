@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "christmas-lights"
+version = "0.1.0"
+description = "Capture system audio and stream bass/treble brightness to a D1 mini fairy-light controller over WiFi (UDP)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "soundcard>=0.4",
+]
+
+[project.scripts]
+christmas-lights = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
